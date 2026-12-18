@@ -3,7 +3,7 @@ import Layout from "@/components/Layout";
 import Head from "next/head";
 import React, { useEffect, useRef } from "react";
 import Image from "next/image";
-import nirajPic1 from "../../public/images/profile/nirajPic1.jpg"
+import nirajPic1 from "../../public/images/profile/nirajPic1.webp"
 import { useMotionValue, useInView, useSpring } from "framer-motion";
 import Skills from "@/components/Skills";
 import Experience from '@/components/Experience';

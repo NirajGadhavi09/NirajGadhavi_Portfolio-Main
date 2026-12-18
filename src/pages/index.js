@@ -2,7 +2,7 @@ import AnimatedText from '@/components/AnimatedText';
 import Layout from '@/components/Layout';
 import Head from 'next/head';
 import Image from 'next/image';
-import nirajPic22 from '../../public/images/profile/nirajPic22.png';
+import nirajPic22 from '../../public/images/profile/nirajPic22.webp';
 import Link from 'next/link';
 import HireMe from '@/components/HireMe';
 import lightBulb from "../../public/images/svgs/miscellaneous_icons_1.svg"
